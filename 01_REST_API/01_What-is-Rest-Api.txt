@@ -1,0 +1,155 @@
+# REST API (Representational State Transfer)
+
+## 1. What is an API?
+
+API stands for Application Programming Interface.
+
+An API acts as a communication bridge between two software applications, allowing them to exchange data and functionality.
+
+Example:
+- React frontend sends a request.
+- Spring Boot backend receives the request.
+- Backend communicates with MySQL.
+- Backend returns data to React.
+
+## 2. What is REST?
+
+REST stands for Representational State Transfer.
+
+REST is an architectural style used to design network-based applications.
+
+A REST API follows REST architectural principles and commonly uses HTTP to communicate between client and server.
+
+## 3. What is a REST API?
+
+A REST API is an API that follows REST architectural principles and uses HTTP methods to perform operations on resources.
+
+REST APIs commonly exchange data in JSON format.
+
+Example JSON:
+
+{
+    "id": 1,
+    "name": "Meet",
+    "role": "Java Developer"
+}
+
+## 4. HTTP Methods
+
+HTTP methods define what operation we want to perform on a resource.
+
+1. GET – Retrieve data.
+2. POST – Create new data.
+3. PUT – Completely update existing data.
+4. PATCH – Partially update existing data.
+5. DELETE – Delete existing data.
+
+## 5. What is an Endpoint?
+
+An endpoint is a specific URL through which a client accesses a resource on the server.
+
+Example:
+
+GET /api/users
+
+POST /api/users
+
+GET /api/users/1
+
+DELETE /api/users/1
+
+## 6. What is JSON?
+
+JSON stands for JavaScript Object Notation.
+
+It is a lightweight data-interchange format used to exchange information between applications.
+
+Example:
+
+{
+    "id": 101,
+    "name": "Meet",
+    "email": "meet@gmail.com"
+}
+
+## 7. How REST API Works
+
+Step 1: Client sends an HTTP request.
+
+Step 2: Server receives the request.
+
+Step 3: Backend processes the request.
+
+Step 4: Backend communicates with the database if required.
+
+Step 5: Server sends an HTTP response.
+
+Step 6: Client receives and displays the response.
+
+## 8. HTTP Status Codes
+
+200 – OK (Request successful).
+
+201 – Created (Resource successfully created).
+
+400 – Bad Request (Invalid request).
+
+401 – Unauthorized (Authentication required or invalid).
+
+403 – Forbidden (Access denied).
+
+404 – Not Found (Resource not found).
+
+500 – Internal Server Error (Server-side error).
+
+## 9. REST API in Spring Boot
+
+Spring Boot provides annotations to develop REST APIs.
+
+Important annotations:
+
+1. @RestController – Defines a REST controller.
+2. @RequestMapping – Defines a base URL.
+3. @GetMapping – Handles GET requests.
+4. @PostMapping – Handles POST requests.
+5. @PutMapping – Handles PUT requests.
+6. @PatchMapping – Handles PATCH requests.
+7. @DeleteMapping – Handles DELETE requests.
+8. @RequestBody – Reads request data.
+9. @PathVariable – Extracts values from URL paths.
+10. @RequestParam – Reads query parameters.
+
+## 10. API vs REST API
+
+API is a general communication interface between applications.
+
+REST API is a specific type of API that follows REST architectural principles.
+
+Remember:
+
+Every REST API is an API, but every API is not a REST API.
+
+## 11. Real-World Example
+
+Consider an e-commerce application.
+
+GET /api/products
+→ Fetch all products.
+
+GET /api/products/101
+→ Fetch product with ID 101.
+
+POST /api/products
+→ Add a new product.
+
+PUT /api/products/101
+→ Update product 101.
+
+DELETE /api/products/101
+→ Delete product 101.
+
+## Conclusion
+
+REST APIs allow frontend and backend applications to communicate through standardized HTTP requests and responses.
+
+Spring Boot makes it easier to develop REST APIs using Java.

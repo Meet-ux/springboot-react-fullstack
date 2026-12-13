@@ -1,0 +1,52 @@
+# 03 – Resources, URI & Sub-Resources
+
+### 1. Resource
+1. A resource is any data or object exposed by a REST API.
+2. Examples: Users, Products, Orders, Students.
+3. Every resource is identified using a URI.
+4. Resources are accessed through HTTP requests.
+5. HTTP methods perform operations on resources.
+
+### 2. URI (Uniform Resource Identifier)
+1. URI stands for Uniform Resource Identifier.
+2. It uniquely identifies a resource.
+3. URI is used to identify and access resources in REST APIs.
+4. Use meaningful names to represent resources.
+5. Prefer nouns instead of verbs in URI.
+6. Example: `/api/users`
+7. Example: `/api/products/101`
+
+### 3. Sub-Resource
+1. A sub-resource is a resource associated with another resource.
+2. It represents a relationship between two resources.
+3. Sub-resources are commonly represented using nested URIs.
+4. Example: `/api/users/101/orders`
+5. Here, orders belong to user ID 101.
+6. Example: `/api/users/101/orders/5`
+7. It identifies order ID 5 belonging to user ID 101.
+
+### 4. Practical Examples
+
+GET `/api/users` – Get all users.
+
+GET `/api/users/101` – Get a specific user.
+
+POST `/api/users` – Create a new user.
+
+GET `/api/users/101/orders` – Get all orders of a user.
+
+POST `/api/users/101/orders` – Create an order for a user.
+
+DELETE `/api/users/101` – Delete a user.
+
+### 5. Important Points
+- Use meaningful and descriptive URIs.
+- Prefer plural nouns like `/users` and `/products`.
+- Avoid using verbs in resource URIs.
+- Use nested URIs for related sub-resources.
+- Use HTTP methods to perform CRUD operations.
+
+### Quick Revision
+- Resource: The data or object.
+- URI: Unique identifier of a resource.
+- Sub-resource: A related resource associated with another resource.

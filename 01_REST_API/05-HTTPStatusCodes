@@ -1,0 +1,67 @@
+HTTP STATUS CODES IN REST API
+
+1. What are HTTP Status Codes?
+- HTTP status codes are three-digit numbers returned by the server.
+- They indicate the result of a client's HTTP request.
+- They help the client understand whether a request was successful or failed.
+
+2. Categories of HTTP Status Codes
+
+A. 1xx – Informational
+- Indicates that the request was received and processing is continuing.
+- Example: 100 Continue.
+
+B. 2xx – Success
+- Indicates that the request was successfully received and processed.
+- 200 OK – Request completed successfully.
+- 201 Created – New resource successfully created.
+- 202 Accepted – Request accepted for processing.
+- 204 No Content – Request successful, but no response body is returned.
+
+C. 3xx – Redirection
+- Indicates that further action is required to complete the request.
+- 301 Moved Permanently – Resource has permanently moved.
+- 302 Found – Temporary redirection.
+- 304 Not Modified – Cached resource has not changed.
+
+D. 4xx – Client Error
+- Indicates an error in the client's request.
+- 400 Bad Request – Invalid request.
+- 401 Unauthorized – Authentication is required or invalid.
+- 403 Forbidden – Client does not have permission.
+- 404 Not Found – Requested resource does not exist.
+- 405 Method Not Allowed – HTTP method is not supported for the resource.
+- 409 Conflict – Request conflicts with the current resource state.
+- 415 Unsupported Media Type – Unsupported request content type.
+- 429 Too Many Requests – Too many requests sent by the client.
+
+E. 5xx – Server Error
+- Indicates that the server failed to process a valid request.
+- 500 Internal Server Error – Unexpected server error.
+- 501 Not Implemented – Server does not support the requested functionality.
+- 502 Bad Gateway – Invalid response received from an upstream server.
+- 503 Service Unavailable – Server is temporarily unavailable.
+- 504 Gateway Timeout – Upstream server did not respond in time.
+
+3. Important Points
+- Status codes help identify request success and failure.
+- They are included in HTTP responses.
+- Frontend applications use status codes to handle API responses.
+- Spring Boot provides ResponseEntity to control HTTP status codes.
+
+4. Example in Spring Boot
+
+return ResponseEntity.ok("User fetched successfully");
+
+return ResponseEntity.status(201).body("User created successfully");
+
+return ResponseEntity.notFound().build();
+
+5. Quick Revision
+- 1xx = Informational
+- 2xx = Success
+- 3xx = Redirection
+- 4xx = Client Error
+- 5xx = Server Error
+
+Remember: HTTP status codes communicate the result of an HTTP request from the server to the client.

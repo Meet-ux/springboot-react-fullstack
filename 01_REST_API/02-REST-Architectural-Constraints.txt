@@ -1,0 +1,24 @@
+# REST Architectural Constraints
+
+REST architecture consists of six constraints:
+
+1. **Client-Server:** Separates frontend (client) and backend (server), allowing independent development.
+
+2. **Stateless:** Every client request must contain all necessary information. Server does not store client session state between requests.
+
+3. **Cacheable:** Responses should specify whether they can be cached to improve performance and reduce server load.
+
+4. **Uniform Interface:** Provides a standard way for clients and servers to communicate using consistent URLs, HTTP methods and resource representations.
+
+5. **Layered System:** Architecture is divided into multiple layers, such as client, server, API gateway and database.
+
+6. **Code on Demand (Optional):** Server can send executable code to the client to extend its functionality, such as JavaScript.
+
+### Benefits of REST Architecture
+- Scalability
+- Flexibility
+- Simplicity
+- Better performance
+- Easy maintenance
+
+**Remember:** REST has six architectural constraints, and Code on Demand is optional.

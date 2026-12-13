@@ -1,0 +1,63 @@
+# SPRING BOOT
+
+1. What is Spring Boot?
+- Spring Boot is a Java-based framework built on top of the Spring Framework.
+- It simplifies the development of Java applications.
+- It helps developers create standalone, production-ready applications quickly.
+- It reduces the need for manual configuration.
+
+2. What is Spring Framework?
+- Spring Framework is a Java framework used to develop enterprise applications.
+- It provides features like Dependency Injection (DI), Inversion of Control (IoC), Spring MVC and transaction management.
+- It requires configuration to set up different components and dependencies.
+
+3. What Problems Does Spring Boot Address?
+- Spring Framework traditionally requires considerable manual configuration.
+- Developers need to configure dependencies and application servers.
+- Managing compatible library versions can be difficult.
+- Setting up a project takes additional time.
+- Spring Boot reduces these complexities through auto-configuration and starter dependencies.
+
+4. How Does Spring Boot Help the Spring Framework?
+- Auto-Configuration: Automatically configures application components based on dependencies and settings.
+- Starter Dependencies: Provides predefined dependency groups for specific functionalities.
+- Embedded Server: Provides embedded servers like Tomcat, allowing applications to run independently.
+- Less Configuration: Reduces manual XML and Java configuration.
+- Production Ready: Provides monitoring and application management features through Spring Boot Actuator.
+
+5. Important Features of Spring Boot
+- Auto-Configuration
+- Starter Dependencies
+- Embedded Servers
+- Spring Boot CLI
+- Spring Boot Actuator
+- Externalized Configuration
+
+6. What are Starter Dependencies?
+- Starters are predefined dependency groups.
+- They simplify dependency management.
+- Example: spring-boot-starter-web provides dependencies required for web application development.
+- Example: spring-boot-starter-data-jpa provides dependencies for JPA-based database operations.
+- Example: spring-boot-starter-security provides Spring Security integration.
+
+7. What is an Embedded Server?
+- An embedded server comes packaged with the application.
+- Spring Boot commonly uses embedded Tomcat for web applications.
+- It allows applications to run without manually installing and configuring an external server.
+- The application can run using a simple Java command.
+
+8. What is Auto-Configuration?
+- Auto-configuration automatically configures Spring application components.
+- It checks available dependencies and existing configurations.
+- It reduces the need for manual setup.
+- Developers can override the default configuration when required.
+
+9. Spring Boot vs Spring Framework
+- Spring Framework provides the core infrastructure for Java applications.
+- Spring Boot simplifies application development using the Spring Framework.
+- Spring Framework requires more manual configuration in traditional setups.
+- Spring Boot provides auto-configuration and starter dependencies.
+- Spring Boot makes application setup and deployment easier.
+
+10. Conclusion
+Spring Boot simplifies Spring application development by reducing configuration, managing dependencies, providing embedded servers and supporting production-ready applications.

@@ -1,0 +1,53 @@
+HTTP METHODS IN REST API
+
+HTTP methods define the type of operation performed on a resource in a REST API.
+
+1. GET
+- Used to retrieve or fetch data from the server.
+- Does not modify existing resources.
+- It is a safe and idempotent method.
+- Example: GET /api/users
+- Retrieves all users.
+
+2. POST
+- Used to create a new resource on the server.
+- Data is generally sent in the request body.
+- Commonly used for registration and data submission.
+- Example: POST /api/users
+- Creates a new user.
+
+3. PUT
+- Used to completely update or replace an existing resource.
+- Generally requires the complete resource representation.
+- It is an idempotent method.
+- Example: PUT /api/users/101
+- Replaces the details of user 101.
+
+4. PATCH
+- Used to partially update an existing resource.
+- Only specified fields are modified.
+- Other fields remain unchanged.
+- Example: PATCH /api/users/101
+- Updates only the specified user information.
+
+5. DELETE
+- Used to remove an existing resource from the server.
+- Identifies the resource using its URI.
+- It is an idempotent method.
+- Example: DELETE /api/users/101
+- Deletes user 101.
+
+IMPORTANT CONCEPT: IDEMPOTENCY
+
+- Idempotency means performing the same request multiple times produces the same intended server state.
+- GET, PUT and DELETE are idempotent.
+- POST is not necessarily idempotent.
+- PATCH is not necessarily idempotent.
+
+QUICK REVISION
+
+GET = Read
+POST = Create
+PUT = Complete Update
+PATCH = Partial Update
+DELETE = Remove

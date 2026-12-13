@@ -1,0 +1,38 @@
+# SPRING BOOT FEATURES
+
+1. **Auto-Configuration:** Automatically configures application components based on available dependencies.
+
+   Example: Adding `spring-boot-starter-web` automatically configures web-related components.
+
+2. **Starter Dependencies:** Provides predefined dependency groups to simplify dependency management.
+
+   Example: `spring-boot-starter-data-jpa` for database operations.
+
+3. **Embedded Server:** Provides servers like Tomcat without requiring separate installation.
+
+   Example: Run application using `java -jar application.jar`.
+
+4. **Standalone Application:** Allows applications to run independently without external server deployment.
+
+5. **Spring Boot Actuator:** Provides application monitoring and health-check endpoints.
+
+   Example: `/actuator/health`
+
+6. **Externalized Configuration:** Allows configuration through external files.
+
+   Example: `server.port=8081` in `application.properties`.
+
+7. **Spring Boot DevTools:** Automatically restarts the application when code changes during development.
+
+8. **Database Integration:** Simplifies database connectivity using Spring Data JPA and Hibernate.
+
+9. **REST API Development:** Provides annotations to develop REST APIs easily.
+
+   Example: `@RestController`, `@GetMapping`.
+
+10. **Dependency Injection:** Automatically provides required objects using the Spring IoC container.
+
+   Example: Constructor injection of a service into a controller.
+
+### Conclusion
+Spring Boot simplifies Java development through auto-configuration, starter dependencies, embedded servers and reduced manual configuration.
