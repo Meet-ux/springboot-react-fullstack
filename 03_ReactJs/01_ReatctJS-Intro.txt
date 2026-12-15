@@ -1,0 +1,202 @@
+REACT JS NOTES
+
+1. INTRODUCTION TO REACT JS
+
+- React JS is an open-source JavaScript library used to build user interfaces (UI), especially for web applications.
+- It was developed by Facebook (now Meta).
+- React helps developers create fast, interactive, and reusable UI components.
+- It is mainly used to develop Single Page Applications (SPA).
+- React updates the necessary parts of the UI when data changes.
+
+KEY FEATURES OF REACT JS
+
+1. Component-Based Architecture
+2. Virtual DOM
+3. Reusable Components
+4. JSX (JavaScript XML)
+5. One-Way Data Flow
+6. Declarative UI
+
+
+2. COMPONENT-BASED ARCHITECTURE
+
+Component-Based Architecture is a programming approach in which a user interface is divided into small, independent, and reusable parts called components.
+
+Each component handles a specific part of the user interface.
+
+Instead of writing the entire website in one file, React allows developers to divide the UI into multiple components.
+
+EXAMPLE: E-COMMERCE WEBSITE
+
+An e-commerce website can be divided into the following components:
+
+                    App Component
+                          |
+             -------------------------
+             |           |           |
+           Navbar      Main        Footer
+                       Component
+                          |
+                    -------------
+                    |           |
+                 Product     Sidebar
+                 Component
+
+EXAMPLE OF REACT COMPONENTS
+
+function Navbar() {
+    return <h1>My Website</h1>;
+}
+
+function Product() {
+    return <h2>Product Name: Laptop</h2>;
+}
+
+function Footer() {
+    return <p>Copyright 2026</p>;
+}
+
+function App() {
+    return (
+        <div>
+            <Navbar />
+            <Product />
+            <Footer />
+        </div>
+    );
+}
+
+export default App;
+
+
+ADVANTAGES OF COMPONENT-BASED ARCHITECTURE
+
+1. Reusability: Components can be reused multiple times.
+2. Maintainability: Easy to modify and manage code.
+3. Modularity: Each component handles a specific responsibility.
+4. Scalability: Large applications can be divided into smaller components.
+5. Easy Testing: Individual components can be tested separately.
+
+
+3. WHAT IS VIRTUAL DOM IN REACT?
+
+Virtual DOM stands for Virtual Document Object Model.
+
+- DOM represents the structure of an HTML document as a tree of objects.
+- Virtual DOM is a lightweight, in-memory representation of the UI.
+- React uses it to efficiently manage UI updates.
+- It helps avoid unnecessary changes to the actual DOM.
+
+HOW VIRTUAL DOM WORKS
+
+STEP 1: INITIAL RENDERING
+React creates a Virtual DOM representation of the UI and updates the actual browser DOM to display it.
+
+STEP 2: STATE OR PROPS CHANGE
+When a component's state or props change, React renders the component again and creates a new UI representation.
+
+STEP 3: DIFFING
+React compares the new Virtual DOM with the previous Virtual DOM to identify differences.
+
+STEP 4: RECONCILIATION
+React determines which changes are required in the UI.
+
+STEP 5: ACTUAL DOM UPDATE
+React applies the necessary changes to the actual DOM instead of recreating the entire webpage.
+
+VIRTUAL DOM WORKING FLOWCHART
+
+       React Component
+              |
+              v
+       Initial Virtual DOM
+              |
+              v
+        Actual DOM Updated
+              |
+              v
+       State / Props Change
+              |
+              v
+        New Virtual DOM
+              |
+              v
+     Compare Previous and New
+          Virtual DOM
+              |
+              v
+        Find Differences
+              |
+              v
+        Reconciliation
+              |
+              v
+      Update Required Parts
+       of the Actual DOM
+
+
+EXAMPLE OF VIRTUAL DOM
+
+Suppose a webpage displays:
+
+Name: Tony
+Age: 25
+
+Now, the age changes from 25 to 26.
+
+React compares the previous and new UI representations and identifies that only the age has changed.
+
+It updates the necessary part of the actual DOM instead of recreating the entire webpage.
+
+ADVANTAGES OF VIRTUAL DOM
+
+1. Efficient UI updates.
+2. Reduces unnecessary DOM manipulation.
+3. Helps improve performance in many UI-update scenarios.
+4. Makes dynamic user interfaces easier to manage.
+
+
+4. DIFFERENCE BETWEEN REAL DOM AND VIRTUAL DOM
+
+REAL DOM:
+
+- Represents the actual HTML structure in the browser.
+- Direct manipulation changes the browser's displayed document.
+- Updating elements can involve browser layout and rendering work.
+
+VIRTUAL DOM:
+
+- A lightweight representation of the UI maintained by React.
+- React compares UI representations to determine necessary updates.
+- Helps React manage UI changes efficiently.
+
+
+5. IMPORTANT INTERVIEW QUESTIONS
+
+Q1. What is React JS?
+
+React JS is an open-source JavaScript library used to build interactive and reusable user interfaces.
+
+Q2. What is a component in React?
+
+A component is a reusable and independent part of the user interface that manages a specific section of an application.
+
+Q3. What is Component-Based Architecture?
+
+It is an approach in which an application is divided into smaller, independent, and reusable components.
+
+Q4. What is Virtual DOM?
+
+Virtual DOM is a lightweight, in-memory representation of the actual DOM that React uses to identify and manage UI updates efficiently.
+
+Q5. What is Reconciliation in React?
+
+Reconciliation is the process React uses to compare previous and new UI representations and determine which updates are required.
+
+Q6. What is JSX?
+
+JSX stands for JavaScript XML. It allows developers to write HTML-like syntax inside JavaScript code to describe UI elements.
+
+Q7. What is SPA?
+
+SPA stands for Single cPage Application. It is a web application that updates its content dynamically without reloading the entire webpage for every navigation.
