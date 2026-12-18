@@ -30,7 +30,9 @@ function App() {
 
         {/* <HelloWorld/> */}
         <Student
-          techStack = {arr}
+            firstName="Clint"
+            lastName="Barton"
+            email="CliBarton23@gmail.com"
         />
 
     </div>

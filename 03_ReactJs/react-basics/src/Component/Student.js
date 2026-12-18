@@ -1,12 +1,17 @@
-const Student=(props)=>{    
+//const Student=(firstName,lastName,email)=>{   
+
+const Student=(props)=>{   
+    
+    const {firstName,lastName,email} = props
+
     return(
         <div>
             <h1>Heading</h1>
-            {/* <p>Student First Name {props.student.firstName}</p>
-            <p>Student Last Name :- {props.student.lastName}</p>
-            <p>Student Email ID :- {props.student.studentEmail}</p>            */}
+            <p>Student First Name :- {firstName}</p>
+            <p>Student Last Name :- {lastName}</p>
+            <p>Student Email ID :- {email}</p>           
 
-            <p>The techStack is {props.techStack}</p>
+            {/* <p>The techStack is {props.techStack}</p> */}
         </div>
     )
 }
