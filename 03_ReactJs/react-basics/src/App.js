@@ -5,9 +5,18 @@ import Greeting from './Component/Greeting';
 import { FirstComponent as FC , SecondComponent as SC} from './Component/MyComponents';
 import MC from './Component/MyComponents';
 import HelloWorld from './Component/HelloWorld';
-
+import Student from './Component/Student';
 
 function App() {
+
+  // const student={
+  //     firstName:"Natasha",
+  //     lastName:"Romanoff",
+  //     studentEmail:"natRom112@gmail.com"
+  // }
+
+  const arr = ['HTML' , 'CSS' , 'Javascript'];
+
   return (
     <div className="App">
         {/* <Welcome name="Tony"/>
@@ -19,7 +28,10 @@ function App() {
         <SC/>
         <MC/> */}
 
-        <HelloWorld/>
+        {/* <HelloWorld/> */}
+        <Student
+          techStack = {arr}
+        />
 
     </div>
   );
