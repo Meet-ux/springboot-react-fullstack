@@ -6,6 +6,7 @@ import { FirstComponent as FC , SecondComponent as SC} from './Component/MyCompo
 import MC from './Component/MyComponents';
 import HelloWorld from './Component/HelloWorld';
 import Student from './Component/Student';
+import Employee from './Component/Employee';
 
 function App() {
 
@@ -29,12 +30,13 @@ function App() {
         <MC/> */}
 
         {/* <HelloWorld/> */}
-        <Student
+
+        <Employee
             firstName="Clint"
             lastName="Barton"
             email="CliBarton23@gmail.com"
         />
-
+        
     </div>
   );
 }

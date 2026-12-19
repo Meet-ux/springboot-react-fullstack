@@ -12,6 +12,8 @@ const Student=(props)=>{
             <p>Student Email ID :- {email}</p>           
 
             {/* <p>The techStack is {props.techStack}</p> */}
+
+            
         </div>
     )
 }
