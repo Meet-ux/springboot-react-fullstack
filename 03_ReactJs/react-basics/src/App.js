@@ -9,6 +9,7 @@ import Student from './Component/Student';
 import Employee from './Component/Employee';
 import User from './Component/User';
 import EventHandling from './Component/EventHandling';
+import ConditionRendering from './Component/ConditionalRendering';
 
 function App() {
 
@@ -35,7 +36,9 @@ function App() {
 
         {/* <User/> */}
 
-        <EventHandling/>
+        {/* <EventHandling/> */}
+
+        <ConditionRendering/>
         
     </div>
   );
