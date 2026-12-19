@@ -7,6 +7,8 @@ import MC from './Component/MyComponents';
 import HelloWorld from './Component/HelloWorld';
 import Student from './Component/Student';
 import Employee from './Component/Employee';
+import User from './Component/User';
+import EventHandling from './Component/EventHandling';
 
 function App() {
 
@@ -31,11 +33,9 @@ function App() {
 
         {/* <HelloWorld/> */}
 
-        <Employee
-            firstName="Clint"
-            lastName="Barton"
-            email="CliBarton23@gmail.com"
-        />
+        {/* <User/> */}
+
+        <EventHandling/>
         
     </div>
   );
